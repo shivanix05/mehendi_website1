@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>about page</title>
+        <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Tangerine:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contactForm');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(event) {
+                    // Basic form validation
+                    const name = document.getElementById('name').value.trim();
+                    const phone = document.getElementById('phone').value.trim();
+                    const address = document.getElementById('address').value.trim();
+                    
+                    let isValid = true;
+                    let errorMessage = 'thank you';
+                    
+                    if (!name) {
+                        isValid = false;
+                        errorMessage += 'Please enter your name.\n';
+                    }
+                    
+                    if (!phone) {
+                        isValid = false;
+                        errorMessage += 'Please enter your phone number.\n';
+                    } else if (!/^[0-9+\-\s]{10,15}$/.test(phone)) {
+                        isValid = false;
+                        errorMessage += 'Please enter a valid phone number.\n';
+                    }
+                    
+                    if (!address) {
+                        isValid = false;
+                        errorMessage += 'Please enter your address.\n';
+                    }
+                    
+                    if (!isValid) {
+                        event.preventDefault();
+                        alert('Please correct the following errors:\n' + errorMessage);
+                    }
+                });
+            }
+        });
+    </script>
+    
+    </head>
+    <body>
+        <header>
+            <!-- Navigation Bar -->
+            <nav class="navbar navbar-expand-lg navbar-dark" >
+                <div class="container">
+                    <a class="navbar-brand" href="home.html">
+                        <span class="brand-text">Shivani Mishra</span>
+                        <span class="brand-tagline">Mehndi Artist</span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link " 
+                                   href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " 
+                                   href="gallery.html">Gallery</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " 
+                                   href="videos.html">Videos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link }" 
+                                   href="about.html">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " 
+                                   href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            </header>
+           
+<section class="page-header">
+    <div class="container">
+        <h1>Contact Me</h1>
+        <p>Book a mehndi session or inquire about my services</p>
+    </div>
+</section>
+
+<section class="contact-section py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p class="lead">I'd love to hear from you! Fill out the form to book a mehndi session or inquire about my services.</p>
+                    
+                    <div class="contact-details mt-4">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h5>Phone</h5>
+                                <p>+91 6264204873</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h5>Email</h5>
+                                <p>contact@shivanimehndi.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h5>Location</h5>
+                                <p>Damoh, India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h5>Business Hours</h5>
+                                <p>Monday - Saturday: 10:00 AM - 7:00 PM</p>
+                                <p>Sunday: By appointment only</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links mt-4">
+                        <h5>Connect With Me</h5>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/" target="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/accounts/login/?hl=en" target="https://www.instagram.com/accounts/login/?hl=en"><i class="fab fa-instagram"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6">
+                <div class="contact-form-container">
+                    <h3>Book Your Session</h3>
+                    <p>Fill out the form below with your details and requirements.</p>
+                    
+                    <form action="contact.html" method="POST" class="contact-form mt-4" id="contactForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">
+                                        Full Name 
+                                        <span class="text-danger">*</span>
+                                    </label>
+                                    <input type="text" class="form-control" id="name" name="name" required>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" name="email">
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                                    <input type="tel" class="form-control" id="phone" name="phone" required>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="occasion" class="form-label">Occasion</label>
+                                    <select class="form-select" id="occasion" name="occasion">
+                                        <option value="">Select Occasion</option>
+                                        <option value="Wedding">Wedding</option>
+                                        <option value="Engagement">Engagement</option>
+                                        <option value="Karwa Chauth">Karwa Chauth</option>
+                                        <option value="Teej">Teej</option>
+                                        <option value="Diwali">Diwali</option>
+                                        <option value="Birthday">Birthday</option>
+                                        <option value="Baby Shower">Baby Shower</option>
+                                        <option value="Corporate Event">Corporate Event</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="date" class="form-label">Preferred Date</label>
+                                    <input type="date" class="form-control" id="date" name="date">
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="address" class="form-label">Address <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="address" name="address" required>
+                                </div>
+                            </div>
+                            
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Additional Requirements</label>
+                                    <textarea class="form-control" id="message" name="message" rows="4"></textarea>
+                                </div>
+                            </div>
+                            
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary w-100">Submit Booking Request</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="faq-section py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+        
+        <div class="faq-container">
+            <details open>
+                <summary><strong>How far in advance should I book your services?</strong></summary>
+                <p>For bridal mehndi, I recommend booking at least 1-2 months in advance, especially during peak wedding seasons. For other occasions, 1-2 weeks' notice is usually sufficient, but it's always better to book early to ensure availability.</p>
+            </details>
+
+            <details>
+                <summary><strong>What is your pricing structure?</strong></summary>
+                <p>My pricing varies based on the complexity of designs, coverage area, and occasion. Bridal packages start from ₹5,000, while party mehndi starts from ₹500 per hand. Corporate events and workshops are priced based on specific requirements. Please contact me for a personalized quote.</p>
+            </details>
+
+            <details>
+                <summary><strong>Do you provide home services?</strong></summary>
+                <p>Yes, I offer home services within Delhi NCR. For locations outside this area, additional travel charges may apply. Please mention your exact location in the booking form for an accurate quote.</p>
+            </details>
+
+            <details>
+                <summary><strong>How long does the mehndi application take?</strong></summary>
+                <p>The duration depends on the coverage and intricacy of the design. Bridal mehndi typically takes 4-6 hours for full hands and feet. Single-hand designs may take 15-60 minutes depending on complexity. I'll provide you with an estimated timeframe when you book.</p>
+            </details>
+
+            <details>
+                <summary><strong>What type of mehndi do you use?</strong></summary>
+                <p>I use 100% natural mehndi paste made from high-quality henna powder. The paste is freshly prepared for each client using natural ingredients for color enhancement like lemon juice, sugar, and essential oils. I do not use any chemical additives or black henna that can cause allergic reactions.</p>
+            </details>
+        </div>
+    </div>
+</section>
+
+
+   
+</body>
+</html>

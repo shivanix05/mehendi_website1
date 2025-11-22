@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>about page</title>
+        <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Tangerine:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <!-- Navigation Bar -->
+            <nav class="navbar navbar-expand-lg navbar-dark" >
+                <div class="container">
+                    <a class="navbar-brand" href="home.html">
+                        <span class="brand-text">Shivani Mishra</span>
+                        <span class="brand-tagline">Mehndi Artist</span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link " 
+                                   href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " 
+                                   href="gallery.html">Gallery</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " 
+                                   href="videos.html">Videos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link }" 
+                                   href="about.html">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " 
+                                   href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            </header>
+           
+<section class="page-header">
+    <div class="container">
+        <h1>Mehndi Gallery</h1>
+        <p>Explore my portfolio of mehndi designs for various occasions</p>
+    </div>
+</section>
+<section class="gallery-section py-5">
+    <div class="container">
+        <div class="gallery-filter mb-4">
+            <button class="btn btn-outline-secondary active" data-filter="all">All</button>
+            <button class="btn btn-outline-secondary" data-filter="bridal">Bridal</button>
+            <button class="btn btn-outline-secondary" data-filter="arabic">Arabic</button>
+            <button class="btn btn-outline-secondary" data-filter="indo-western">Indo-Western</button>
+            <button class="btn btn-outline-secondary" data-filter="festive">Festive</button>
+        </div>
+        
+        <div class="row g-4 gallery-container">
+<!-- Gallery items with SVG placeholders for mehndi design patterns -->
+            <div class="col-md-4 col-sm-6 gallery-item" data-category="bridal">
+                <div class="gallery-card">
+                    <div class="gallery-img">
+                        <img src="gallery1.jpg" alt="Traditional Bridal Mehndi" class="img-fluid">
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Traditional Bridal</h4>
+                        <p>Full hand bridal mehndi with intricate detailing</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 col-sm-6 gallery-item" data-category="arabic">
+                <div class="gallery-card">
+                    <div class="gallery-img">
+                        <img src="gallery6.jpg" alt="Arabic Flow Mehndi" class="img-fluid">
+                    </div>
+                    <div class="gallery-info">
+<h4>Arabic Flow</h4>
+                        <p>Flowy Arabic design with minimal filling</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 col-sm-6 gallery-item" data-category="indo-western">
+                <div class="gallery-card">
+                    <div class="gallery-img">
+                        <img src="gallery7.jpg"  class="img-fluid" alt="">
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Fusion Design</h4>
+                        <p>Modern pattern with geometric elements</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 col-sm-6 gallery-item" data-category="festive">
+                <div class="gallery-card">
+                    <div class="gallery-img">
+                        <img src="gallery2.jpg"  class="img-fluid" alt="">
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Festive Joy</h4>
+                        <p>Playful design for festival celebrations</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 col-sm-6 gallery-item" data-category="bridal">
+                <div class="gallery-card">
+                    <div class="gallery-img">
+                        <img src="gallery3.jpg" alt="Royal Bridal Mehndi" class="img-fluid">
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Royal Bridal</h4>
+                        <p>Elaborate design fit for a royal bride</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 col-sm-6 gallery-item" data-category="arabic">
+<div class="gallery-card">
+                    <div class="gallery-img">
+                        <img src="gallery5.jpg" alt="Arabic Elegance Mehndi" class="img-fluid">
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Arabic Elegance</h4>
+                        <p>Graceful Arabic design with flowing lines</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 col-sm-6 gallery-item" data-category="indo-western">
+                <div class="gallery-card">
+                    <div class="gallery-img">
+                        <img src="gallery4.jpg" alt="Contemporary Chic Mehndi" class="img-fluid">
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Contemporary Indo-Western</h4>
+                        <p>Modern take on traditional elements</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 col-sm-6 gallery-item" data-category="festive">
+                <div class="gallery-card">
+                    <div class="gallery-img">
+                        <img src="gallery7.jpg" alt="Festive Mehndi Design" class="img-fluid">
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Festive Special</h4>
+                        <p>Perfect designs for celebrations and festivals</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 col-sm-6 gallery-item" data-category="bridal">
+                <div class="gallery-card">
+                    <div class="gallery-img">
+                        <img src="gallery4.jpg" alt="Mandala Bridal Mehndi" class="img-fluid">
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Mandala Bridal</h4>
+                        <p>Intricate mandala-inspired bridal design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="booking-cta py-5 bg-light">
+    <div class="container text-center">
+        <h2>Love what you see?</h2>
+        <p class="lead">Book your mehndi session with me for your special occasion.</p>
+        <a href="contact.html" class="btn btn-primary mt-3">Book Now</a>
+    </div>
+</section>
+
+<script>
+    // Gallery filtering
+    document.addEventListener('DOMContentLoaded', function() {
+        const filterButtons = document.querySelectorAll('.gallery-filter button');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                const filter = this.getAttribute('data-filter');
+                
+                galleryItems.forEach(item => {
+                    if (filter === 'all') {
+                        item.style.display = 'block';
+                    } else if (item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
